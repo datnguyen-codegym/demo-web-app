@@ -32,4 +32,3 @@ function generateUsers(n = 200) {
 }
 
 const users = generateUsers(200);
-console.log(users);

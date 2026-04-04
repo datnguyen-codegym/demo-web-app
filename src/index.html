@@ -13,8 +13,6 @@
     <script type="module" src="main.js"></script>
 </head>
 <body>
-<button onclick="deleteUser()"> delete user</button>
-<button onclick="addUser()"> add user</button>
 
 <h1> List user </h1>
 
@@ -30,8 +28,36 @@
         <th>Birth Year</th>
         <th>Province</th>
         <th>City</th>
+        <th>Action</th>
+    </tr>
+    <tr>
+        <td></td>
+        <td>
+            <input type="text" id="filterByName"
+                   oninput="filterUser('name', this.value)">
+        </td>
+        <td>
+            <input type="number" id="filterByBirthYear"
+                   oninput="filterUser('birthYear', this.value)"
+                   min="1925"
+                   max="2026"
+                   style="width: stretch"
+            >
+        </td>
+        <td>
+            <input type="text" id="filterByProvince"
+                   oninput="filterUser('province', this.value)">
+        </td>
+        <td>
+            <input type="text" id="filterByCity"
+                   oninput="filterUser('city', this.value)">
+        </td>
+        <td></td>
     </tr>
     <tbody id="userList">
+
+    </tbody>
+    <tbody id="userList1">
 
     </tbody>
 </table>
